@@ -1,0 +1,127 @@
+/* Estilos generales inspirados en la plantilla responsiva proporcionada */
+* {
+  box-sizing: border-box;
+  font-family: Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #101820;
+  color: #e7edf2;
+  line-height: 1.6;
+}
+
+.cap {
+  background-color: #142b38;
+  color: #ffffff;
+  padding: 18px 15px;
+  text-align: center;
+  border-bottom: 4px solid #e6a23c;
+}
+
+.cap h1 { margin: 0; color: #ffffff; }
+.cap p { margin: 5px 0 0; color: #c5d2dc; }
+
+.menu {
+  float: left;
+  width: 20%;
+  text-align: center;
+  padding: 8px;
+}
+
+.menu a {
+  background-color: #e5e5e5;
+  padding: 10px 8px;
+  margin-top: 7px;
+  display: block;
+  width: 100%;
+  color: #142b38;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.menu a:hover, .menu a.actiu {
+  background-color: #e6a23c;
+  color: #101820;
+}
+
+.main {
+  float: left;
+  width: 60%;
+  padding: 8px 22px;
+}
+
+.right {
+  background-color: #203541;
+  color: #e7edf2;
+  float: left;
+  width: 20%;
+  padding: 15px;
+  margin-top: 7px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.right h3 { color: #f0b85b; }
+.main h2, .main h3 { color: #f0b85b; }
+.main p, .main li { color: #d7e0e6; }
+
+.peu {
+  clear: both;
+  color: #142b38;
+  background-color: #e6a23c;
+  text-align: center;
+  padding: 12px;
+  margin-top: 7px;
+}
+
+a { color: #f0b85b; }
+.main a:hover { color: #ffffff; }
+
+.boto {
+  display: inline-block;
+  background: #e6a23c;
+  color: #101820 !important;
+  padding: 10px 16px;
+  margin: 8px 5px 8px 0;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.targeta {
+  background: #203541;
+  border-left: 4px solid #e6a23c;
+  padding: 12px 16px;
+  margin: 12px 0;
+  border-radius: 4px;
+}
+
+pre {
+  overflow-x: auto;
+  background: #091117;
+  color: #d7e0e6;
+  padding: 12px;
+  border-radius: 5px;
+}
+
+.logo {
+  display: inline-block;
+  border: 2px solid #e6a23c;
+  color: #e6a23c;
+  font-weight: bold;
+  padding: 3px 9px;
+  margin-right: 8px;
+  border-radius: 4px;
+}
+
+@media only screen and (max-width: 620px) {
+  /* En mòbils, les tres columnes passen a ocupar tota l'amplada */
+  .menu, .main, .right {
+    width: 100%;
+    float: none;
+  }
+  .menu { padding: 8px 12px; }
+  .main { padding: 12px 18px; }
+}
